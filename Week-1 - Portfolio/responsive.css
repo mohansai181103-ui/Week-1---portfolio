@@ -1,0 +1,12 @@
+@media (max-width: 600px){
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        padding-top: 10px;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+}
+

@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: var(--primary);
+    color: white;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+}
+
+.menu-btn{
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 24px;
+}
+
+.hero{
+    height: 55vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--light);
+}
+
+section{
+    padding: 20px;
+}
+
+.project-card{
+    padding: 10px;
+    background: var(--light);
+    border-left: 4px solid var(--dark);
+    margin-bottom: 10px;
+}
+
+footer{
+    background: var(--primary);
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+.highlight{
+    color: var(--highlight);
+}
